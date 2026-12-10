@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labyrinth Finder</title>
+<meta name="description" content="Find walking labyrinths and how to access them, starting with Tennessee.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<h1>Labyrinth Finder</h1>
+<p class="sub">Walking labyrinths and how to access them.</p>
+<div class="controls">
+<select id="state" aria-label="State"></select>
+<input id="q" type="search" placeholder="Search city or name" aria-label="Search">
+</div>
+<div class="chips" id="chips"></div>
+<div id="map" role="region" aria-label="Map of labyrinths"></div>
+<div class="ad" data-ad="top"></div>
+<div id="list"></div>
+<div class="ad" data-ad="bottom"></div>
+<p class="foot">Access details change. Confirm hours with the host before you go. Map positions are looked up from addresses and may be approximate. <a href="privacy.html">Privacy</a></p>
+</main>
+<div id="consent"><span>We use cookies for ads and to remember settings.</span><button class="yes" id="yes">Accept</button><button id="no">Decline</button></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
